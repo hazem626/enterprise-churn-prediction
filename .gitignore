@@ -1,5 +1,5 @@
-﻿*.csv
-*.xlsx
+﻿__pycache__/
 .ipynb_checkpoints/
-__pycache__/
-.DS_Store
+*.csv
+*.joblib
+.env
